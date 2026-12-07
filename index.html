@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/estilos.css?v=5ead5db7">
+<link rel="stylesheet" href="css/estilos.css?v=0263a30f">
 </head>
 <body>
 <div class="aviso-propuesta">Propuesta de diseño · Lo resaltado así <mark class="dato">[ejemplo]</mark> lo confirma la residencia · Algunas fotos del equipo y de servicios son de banco de imágenes</div>
@@ -83,7 +83,7 @@
       <p class="intro">Cada semana compartimos actividades que favorecen el bienestar físico, cognitivo, emocional y social de nuestros residentes.</p>
     </div>
     <div style="margin-top:44px" class="pan">
-      <figure class="foto con-img "><img src="img/fotos/pan-bandeja.jpg" alt="Pan casero recién horneado en la cocina de la residencia" loading="lazy"></figure>
+      <figure class="foto con-img foto-video"><video class="video-loop" autoplay muted loop playsinline preload="metadata" poster="img/fotos/pan-bandeja.jpg" aria-label="Video: amasado y pan casero recién horneado en la cocina de la residencia"><source src="video/pan-casero-loop.mp4" type="video/mp4"></video></figure>
       <div class="pan-texto">
         <span class="etiqueta">Lo que nos distingue</span>
         <h3>Pan casero en nuestra cocina</h3>
@@ -96,6 +96,12 @@
       <article class="actividad"><figure class="foto con-img "><img src="img/fotos/kine-grupal.jpg" alt="Kinesiología grupal en la galería" loading="lazy"></figure><div><h3>Kinesiología grupal</h3><p>Ejercicios adaptados para la movilidad y el equilibrio.</p></div></article>
       <article class="actividad"><figure class="foto con-img "><img src="img/fotos/to-trabajos.jpg" alt="Terapia ocupacional" loading="lazy"></figure><div><h3>Terapia ocupacional</h3><p>Trabajos manuales que sostienen la autonomía.</p></div></article>
       <article class="actividad"><figure class="foto con-img "><img src="img/fotos/eventos-tango.jpg" alt="Tango en el parque en un evento" loading="lazy"></figure><div><h3>Eventos y cumpleaños</h3><p>Fechas especiales, música y baile con las familias.</p></div></article>
+    </div>
+    <div class="videos-titulo"><span class="etiqueta">En video</span><h3>Así es una semana en La Luz Divina</h3></div>
+    <div class="videos">
+      <figure class="video-card"><video controls playsinline preload="none" poster="video/pan-casero.jpg"><source src="video/pan-casero.mp4" type="video/mp4"></video><figcaption>Pan casero: del amasado a la mesa</figcaption></figure>
+      <figure class="video-card"><video controls playsinline preload="none" poster="video/kinesiologia.jpg"><source src="video/kinesiologia.mp4" type="video/mp4"></video><figcaption>Kinesiología grupal en la galería</figcaption></figure>
+      <figure class="video-card"><video controls playsinline preload="none" poster="video/musica-en-vivo.jpg"><source src="video/musica-en-vivo.mp4" type="video/mp4"></video><figcaption>Música y tango en el parque</figcaption></figure>
     </div>
     <div class="botones" style="justify-content:center"><a class="btn btn--borde" href="servicios.html#actividades">Ver todas las actividades <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a></div>
   </div>
@@ -217,7 +223,8 @@
     <button class="btn btn--borde" type="button" data-cerrar>Volver al sitio</button>
   </div>
 </dialog>
-<script src="js/consulta.js?v=5ead5db7" defer></script>
-<script src="js/menu.js?v=5ead5db7" defer></script>
+<script src="js/consulta.js?v=0263a30f" defer></script>
+<script src="js/menu.js?v=0263a30f" defer></script>
+<script src="js/videos.js?v=0263a30f" defer></script>
 </body>
 </html>
