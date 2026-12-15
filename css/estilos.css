@@ -462,3 +462,9 @@ main .centrado p,main .centrado .intro,.instituciones p{text-align-last:center}
 main .migas,main .consulta-nota,main .tarjeta-flotante p,main .area p{text-align:left;text-align-last:auto}
 main .servicio p,main .actividad p,main .valor p,main .modalidad p,main .confianza p,main .video-card p{text-align:left;text-align-last:auto}
 .marca img{width:auto;height:54px}@media (max-width:860px){.marca img{height:44px;width:auto}}
+/* Foto grupal real (cuadrada): mostrar la gente completa */
+.foto-grupal{aspect-ratio:3/2;object-position:center}
+.foto-grupal.con-img img{object-position:50% 68%}
+@media (max-width:560px){.foto-grupal{aspect-ratio:1/1}}
+.foto-grupal.con-img img{object-position:50% 42%}
+main .testimonio p{text-align:left;text-align-last:auto}
