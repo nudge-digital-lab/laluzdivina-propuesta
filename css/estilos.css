@@ -428,3 +428,37 @@ section[id],article[id]{scroll-margin-top:110px}
 .video-card video{display:block;width:100%;aspect-ratio:16/10;object-fit:contain;background:#1F4145}
 .video-card figcaption{padding:14px 18px 18px;font:600 1rem/1.3 var(--serif);color:var(--teal)}
 @media (max-width:860px){.videos{grid-template-columns:1fr}}
+
+/* Servicio ancho (Música) */
+.servicio--ancho{grid-column:1/-1;display:grid;grid-template-columns:1.1fr 1fr;padding:0;overflow:hidden;background:var(--teal-900)}
+.servicio-ancho-foto{position:relative;min-height:240px}
+.servicio-ancho-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.servicio-ancho-texto{padding:30px 32px;display:flex;flex-direction:column;gap:12px;justify-content:center}
+@media (max-width:860px){.servicio--ancho{grid-template-columns:1fr}.servicio-ancho-foto{min-height:200px}}
+
+/* Equipo: dirección y áreas */
+.direccion{display:flex;justify-content:center;gap:20px;flex-wrap:wrap;margin-top:40px}
+.dir-card{background:var(--teal);color:#fff;border-radius:var(--radio);padding:22px 30px;min-width:260px;text-align:center;display:grid;gap:4px}
+.dir-card .rol{font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--oro-100)}
+.dir-card b{font:600 1.3rem/1.25 var(--serif)}
+.dir-card .mat{font-size:.85rem;opacity:.8}
+.areas{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:28px}
+.area{background:#fff;border:1px solid var(--teal-50);border-radius:var(--radio);padding:26px 24px}
+.area header{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.area header .ico-circ{width:44px;height:44px}
+.area header .ico-circ svg{width:20px;height:20px}
+.area h3{font-size:1.2rem}
+.area ul{list-style:none;padding:0;display:grid;gap:14px}
+.area li{display:grid;gap:2px;padding-bottom:12px;border-bottom:1px solid var(--teal-50)}
+.area li:last-child{border-bottom:0;padding-bottom:0}
+.area li b{font-weight:600;color:var(--teal-900)}
+.area li .rol{font-size:.9rem;color:var(--oro-700);font-weight:600}
+.area li .mat{font-size:.82rem;color:var(--texto-suave)}
+@media (max-width:960px){.areas{grid-template-columns:1fr}}
+
+/* Textos justificados (regla de SC), con guiones; títulos y notas sin justificar */
+main p{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+main .centrado p,main .centrado .intro,.instituciones p{text-align-last:center}
+main .migas,main .consulta-nota,main .tarjeta-flotante p,main .area p{text-align:left;text-align-last:auto}
+main .servicio p,main .actividad p,main .valor p,main .modalidad p,main .confianza p,main .video-card p{text-align:left;text-align-last:auto}
+.marca img{width:auto;height:54px}@media (max-width:860px){.marca img{height:44px;width:auto}}
