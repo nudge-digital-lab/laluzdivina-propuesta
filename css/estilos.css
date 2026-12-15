@@ -468,3 +468,4 @@ main .servicio p,main .actividad p,main .valor p,main .modalidad p,main .confian
 @media (max-width:560px){.foto-grupal{aspect-ratio:1/1}}
 .foto-grupal.con-img img{object-position:50% 42%}
 main .testimonio p{text-align:left;text-align-last:auto}
+.testimonio{padding-top:52px}.testimonio::before{top:8px;left:28px;right:auto}
