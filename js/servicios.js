@@ -12,6 +12,8 @@
     var s = lista[actual];
     $('sm-foto').src = s.foto;
     $('sm-foto').alt = s.titulo;
+    $('sm-foto-fondo').src = s.entera ? s.foto : '';
+    $('sm-figura').classList.toggle('sm-foto--entera', !!s.entera);
     $('sm-icono').innerHTML = s.icono;
     $('sm-grupo').textContent = s.grupo;
     $('sm-titulo').textContent = s.titulo;

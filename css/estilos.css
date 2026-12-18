@@ -470,3 +470,16 @@ main .servicio p,main .actividad p,main .valor p,main .modalidad p,main .confian
 main .testimonio p{text-align:left;text-align-last:auto}
 .testimonio{padding-top:52px}.testimonio::before{top:8px;left:28px;right:auto}
 .dir-card{min-width:240px;flex:1 1 240px;max-width:280px}
+
+/* Popups: collages enteros sobre fondo desenfocado de la misma foto */
+.sm-foto{overflow:hidden}
+.sm-fondo{display:none}
+.sm-foto--entera .sm-fondo{display:block;position:absolute;inset:-30px;width:calc(100% + 60px);height:calc(100% + 60px);object-fit:cover;filter:blur(22px) saturate(1.1);opacity:.55}
+.sm-foto--entera #sm-foto{object-fit:contain;padding:14px}
+@media (max-width:720px){.sm-foto--entera{min-height:360px}}
+/* Semana con propuestas: par de fotos centrado */
+.par-fotos--centrado{max-width:520px;margin-inline:auto;width:100%}
+.par-fotos--centrado .foto-organica{margin-inline:auto;width:84%}
+.par-fotos--centrado .foto--mini{right:-2%}
+@media (max-width:860px){.par-fotos--centrado{max-width:420px}.par-fotos--centrado .foto--mini{right:0}}
+.sm-foto--entera .sm-icono{display:none}
